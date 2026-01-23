@@ -1,5 +1,5 @@
 {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "releaseNotes": "Aggiunto forgot password",
     "downloadUrl": "https://github.com/mameledss/MemoRise-releases/releases/latest/download/MemoRise-installer.exe",
     "isRequired": false,
