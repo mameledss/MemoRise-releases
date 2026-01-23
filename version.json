@@ -1,6 +1,6 @@
 {
-    "version": "1.0.2",
-    "releaseNotes": "Miglioramenti a TomaTime!",
+    "version": "1.0.3",
+    "releaseNotes": "Aggiunto forgot password",
     "downloadUrl": "https://github.com/mameledss/MemoRise-releases/releases/latest/download/MemoRise-installer.exe",
     "isRequired": false,
     "minVersion": "1.0.0"
